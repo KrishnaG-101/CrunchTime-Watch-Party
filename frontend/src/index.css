@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0D1B2A;
+  --color-secondary: #1B263B;
+  --color-accent-blue: #00D4FF;
+  --color-accent-orange: #FF6B35;
+  --color-text-main: #E0E1DD;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Rajdhani', system-ui, sans-serif;
+}
+
+body {
+  @apply bg-primary text-text-main font-sans;
+  margin: 0;
+  display: flex;
+  min-width: 320px;
+  min-height: 100vh;
+}
